@@ -7,7 +7,7 @@
 
 ---
 
-## Quick Start (no GPU, no database required)
+## Quick Start 
 
 ```bash
 # 1. Install
