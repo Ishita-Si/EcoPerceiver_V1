@@ -1,8 +1,8 @@
 # EcoPerceiverMoE — Complete Project Documentation
 
-**For presentation, evaluation, and deep technical understanding**
+**Deep technical understanding**
 
-> Author: Ishita Singh · B.Tech+M.Tech CS & AI, RGIPT · `24cs019@rgipt.ac.in`
+> Author: Ishita Singh · IDD CSE/AI, RGIPT · `24cs019@rgipt.ac.in`
 > Built on: EcoPerceiver (Moffat et al., ICLR 2025)
 
 ---
