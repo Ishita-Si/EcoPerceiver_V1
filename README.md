@@ -3,7 +3,7 @@
 **Ecosystem-Specialised Sparse Mixture-of-Experts for Physics-Informed Carbon Flux Estimation**
 
 > Enhancement of [EcoPerceiver](https://arxiv.org/abs/2406.04940) (ICLR 2025)  
-> Author: Ishita Singh · IDD CSE/AI, RGIPT · `24cs019@rgipt.ac.in`
+> Author: Ishita Singh · IDD CSE/AI, RGIPT · `24cs2019@rgipt.ac.in`
 
 ---
 
