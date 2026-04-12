@@ -2,7 +2,7 @@
 
 **Deep technical understanding**
 
-> Author: Ishita Singh · IDD CSE/AI, RGIPT · `24cs019@rgipt.ac.in`
+> Author: Ishita Singh · IDD CSE/AI, RGIPT · `24cs2019@rgipt.ac.in`
 > Built on: EcoPerceiver (Moffat et al., ICLR 2025)
 
 ---
