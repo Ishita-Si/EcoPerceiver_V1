@@ -199,3 +199,10 @@ pip install -e .
 ## License
 
 CC-BY 4.0 — builds on EcoPerceiver (same license).
+
+
+## AI Lab Video Support
+
+- Ready-to-read 7–8 minute demo script: `AI_LAB_VIDEO_SCRIPT.md`
+- Includes synthetic-data commands for generating outputs when real SQL data is unavailable.
+- Evaluation output explanation: `EVAL_PLOTS_AND_RESULTS_GUIDE.md`
